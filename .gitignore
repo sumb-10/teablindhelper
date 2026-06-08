@@ -1,0 +1,6 @@
+.open-next
+.next
+tsconfig.tsbuildinfo
+node_modules
+.env.local
+.dev.vars
